@@ -89,3 +89,10 @@ test("loadPlugins entries all have valid categories", () => {
   const valid = new Set(["ui","theme","model","session","memory","tools","skill","workflow","notify","dev","market","fun","usage","vision"]);
   for (const p of plugins) assert.ok(valid.has(p.category), "category valid: " + p.name);
 });
+
+test("campaign reporting can be found by task in Chinese and English", () => {
+  for (const need of ["按广告系列查看广告报表", "Google Ads campaign spend"]) {
+    const hits = search(need, plugins, 5);
+    assert.ok(hits.some((hit) => hit.name === "octer-ai/octer-ads-dsh"), need);
+  }
+});

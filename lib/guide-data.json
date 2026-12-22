@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-08-17",
- "count": 84,
+ "updated": "2026-12-22",
+ "count": 85,
  "plugins": [
   {
    "id": "030611/dsh-telemetry-redactor",
@@ -1581,6 +1581,21 @@
     "自动化",
     "定时",
     "plannotator"
+   ]
+  },
+  {
+   "id": "octer-ai/octer-ads-dsh",
+   "name": "octer-ai/octer-ads-dsh",
+   "url": "https://github.com/octer-ai/octer-ads-dsh",
+   "category": "tools",
+   "descEn": "Review Google Ads, Meta Ads, Amazon Ads, Microsoft Ads, TikTok Ads and GPT Ads campaign reports in the Harness sidebar. Requires OCTER authorization and a linked ad account.",
+   "descZh": "在 Harness 侧栏查看广告投放报表，按广告系列比较花费、点击与转化。需授权 OCTER 并绑定广告账号。",
+   "tags": [
+    "ad reporting",
+    "campaign spend",
+    "广告报表",
+    "投放复盘",
+    "广告系列"
    ]
   }
  ]
